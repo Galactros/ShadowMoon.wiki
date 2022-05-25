@@ -1,1 +1,0 @@
-### [Uma introdução do Plano de gerência de configuração provém uma visão geral do documento inteiro. Isto inclui o propósito, escopo, definições, acrônimos, abreviações, referências e uma visão geral deste Plano de Gerência de Configuração.]
