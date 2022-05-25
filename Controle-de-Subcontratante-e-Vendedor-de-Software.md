@@ -1,0 +1,1 @@
+**[Descreva como o desenvolvimento de software externo ao ambiente do projeto será incorporado.]**
