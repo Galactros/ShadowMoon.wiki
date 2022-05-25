@@ -1,0 +1,1 @@
+**[Identifique os milestones internos e do cliente relacionados com o esforço de gerência de configuração do projeto ou produto. Esta seção deve incluir detalhes de quando o plano deve ser atualizado.]**
