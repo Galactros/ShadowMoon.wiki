@@ -1,0 +1,1 @@
+* [Especifique o propósito desse Plano de Gerência de Configuração.]
