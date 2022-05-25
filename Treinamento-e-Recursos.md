@@ -1,0 +1,1 @@
+**[Descreva as ferramentas de software, pessoal e treinamento requerido para implementar e especificar as atividades da gerência de configuração.]**
